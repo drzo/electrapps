@@ -57,7 +57,7 @@
     "pick-a-good-color": "^1.1.1",
     "recursive-readdir-sync": "^1.0.6",
     "rimraf": "^2.6.1",
-    "sharp": "^0.17.0",
+    "sharp": "^0.34.5",
     "slugg": "^1.1.0",
     "standard": "^10.0.2",
     "yamljs": "^0.2.8"
